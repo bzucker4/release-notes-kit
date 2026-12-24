@@ -1,0 +1,8 @@
+{
+  "name": "atlas-creative-release-notes-kit",
+  "owner": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
+  "metadata": { "description": "Release writing help for developers, by Atlas Creative." },
+  "plugins": [
+    { "name": "release-notes-kit", "source": "./", "description": "Changelogs, version numbers, upgrade notes and release announcements for developers." }
+  ]
+}
