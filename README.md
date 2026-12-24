@@ -28,6 +28,13 @@ Paste them, or point to files or a comparison that Claude can read in your proje
 
 An optional `release-style.md` guide in your working folder can hold your readers, tone, version rules and section names.
 
+## Works well with
+
+Also by Atlas Creative, and found by name in the Claude directory:
+
+- **Cold Clone** checks whether a newcomer can follow your project's guide.
+- **Agent Audit** reviews a plugin or skill for safety before you trust or publish it.
+
 ## Privacy
 
 Release Notes Kit contains written instructions only. It has no server, analytics or telemetry, stores nothing, and sends nothing to Atlas Creative.

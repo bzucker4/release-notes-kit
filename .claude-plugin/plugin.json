@@ -1,7 +1,7 @@
 {
   "name": "release-notes-kit",
   "displayName": "Release Notes Kit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Release writing for developers: turn raw project changes into a clear changelog, choose the right version number, explain what users must change, and draft an honest announcement.",
   "author": { "name": "Atlas Creative", "email": "atlascreative95@gmail.com" },
   "homepage": "https://github.com/bzucker4/release-notes-kit",
