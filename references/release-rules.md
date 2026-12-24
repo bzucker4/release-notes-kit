@@ -25,7 +25,7 @@ If you are not sure, treat it as breaking and say why. A wrong warning costs a m
 ## Always show clearly
 
 - Breaking changes go first, never inside a list of small items.
-- Security fixes get their own section. Say what was at risk and which versions are affected, if known. Do not explain how to abuse the problem. If it is not public yet, tell the user to settle how and when to disclose it first.
+- Security fixes get their own section. Say what was at risk and which versions are affected, if known. Do not explain how to abuse the problem. If it is not public yet, tell the user to settle how and when to disclose it first. Until then, keep it out of the text meant for publishing, give its wording separately marked "hold until disclosed", and remind the user that the public change itself may already reveal it.
 - Known problems that ship with the release are stated.
 
 ## Writing
